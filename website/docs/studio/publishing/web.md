@@ -20,8 +20,8 @@ The `.zip` holds a folder of static files with `index.html` at the top. Any web 
 or static host can serve it:
 
 1. Unzip the download.
-2. Upload the folder's **contents** to your host: for example GitHub Pages, Netlify,
-   Cloudflare Pages, an S3 bucket, or your own nginx or Apache.
+2. Upload the folder's **contents** to your host: for example [Cloudflare Workers](../../publish/web/static-website/hosting/cloudflare.md),
+   Cloudflare Pages, GitHub Pages, Netlify, an S3 bucket, or your own nginx or Apache.
 3. Open the site's address. It has to be served over `http://` or `https://`:
    opening `index.html` from your disk doesn't work.
 
